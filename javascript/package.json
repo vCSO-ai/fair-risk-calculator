@@ -1,0 +1,25 @@
+{
+  "name": "fair-risk-calculator",
+  "version": "1.0.0",
+  "description": "FAIR model cyber risk quantification with Monte Carlo simulation — calculate Loss Event Frequency, Loss Magnitude, and annualized risk",
+  "homepage": "https://vcso.ai/learn/what-is-cyber-risk-quantification/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vCSO-ai/fair-risk-calculator"
+  },
+  "author": "vCSO.ai <contact@vcso.ai>",
+  "license": "MIT",
+  "main": "index.js",
+  "keywords": [
+    "fair",
+    "risk-quantification",
+    "cybersecurity",
+    "monte-carlo",
+    "risk-analysis",
+    "loss-expectancy",
+    "threat-modeling"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  }
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "fair-risk-calculator"
+version = "1.0.0"
+description = "FAIR model cyber risk quantification with Monte Carlo simulation — calculate Loss Event Frequency, Loss Magnitude, and annualized risk"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "vCSO.ai", email = "contact@vcso.ai"}]
+readme = "README.md"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://vcso.ai/learn/what-is-cyber-risk-quantification/"
+Documentation = "https://vcso.ai/learn/fair-vs-monte-carlo-cyber-risk-quantification/"
+Repository = "https://github.com/vCSO-ai/fair-risk-calculator"
+
+[tool.setuptools.packages.find]
+where = ["src"]
